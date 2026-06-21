@@ -47,11 +47,13 @@
 .wru-results__home {
   text-align: right;
   font-weight: 600;
+  color: #8b1a2a;
 }
 
 .wru-results__away {
   text-align: left;
   font-weight: 600;
+  color: #8b1a2a;
 }
 
 .wru-results__score-cell {
@@ -61,6 +63,7 @@
 
 .wru-results__score {
   font-weight: 700;
+  color: #8b1a2a;
 }
 
 .wru-results__walkover {
